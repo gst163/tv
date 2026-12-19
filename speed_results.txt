@@ -1,5 +1,0 @@
-CCTV9,http://125.42.151.117:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0,0.083 MB/s
-厦门卫视,http://125.42.151.117:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0,0.083 MB/s
-山东卫视,http://115.48.160.226:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0,0.083 MB/s
-江苏卫视,http://115.48.160.226:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0,0.083 MB/s
-灵宝新闻综合,http://115.48.160.226:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0,0.083 MB/s
